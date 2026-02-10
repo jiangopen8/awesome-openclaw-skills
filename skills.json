@@ -1,0 +1,69 @@
+{
+  "name": "awesome-openclaw-skills",
+  "version": "1.0.0",
+  "description": "Curated collection of 90+ OpenClaw skills",
+  "totalSkills": 90,
+  "readySkills": 87,
+  "categories": {
+    "macos": {
+      "name": "macOS System",
+      "count": 24,
+      "skills": [
+        "apple-calendar", "apple-contacts", "apple-docs", "apple-mail-search",
+        "apple-media", "apple-music", "apple-notes", "apple-photos",
+        "apple-reminders", "appletv", "calctl", "mac-node-snapshot",
+        "mac-tts", "mac-use", "macbook-optimizer", "mission-control",
+        "notectl", "peekaboo", "screen-vision", "shortcuts",
+        "clawtunes", "atl-mobile"
+      ]
+    },
+    "browser": {
+      "name": "Browser & Web",
+      "count": 11,
+      "skills": [
+        "browser", "agentic-browser", "playwright-browser-automation",
+        "playwright-scraper-skill", "web-scraper", "firecrawl",
+        "firecrawl-cli", "browsh", "atl-browser", "agent-browser-clawdbot"
+      ]
+    },
+    "tts": {
+      "name": "TTS & Voice",
+      "count": 9,
+      "skills": [
+        "mac-tts", "mlx-tts", "openai-tts", "kokoro-tts",
+        "edge-tts-uvx", "voice-wake-say", "homepod-tts",
+        "minimax-tts", "elevenlabs-stt"
+      ]
+    },
+    "screen": {
+      "name": "Screen & OCR",
+      "count": 10,
+      "skills": [
+        "screen-vision", "peekaboo", "screenshot-capture", "snap",
+        "screen-recorder", "camsnap", "deepread-ocr",
+        "terminal-screenshots", "image"
+      ]
+    },
+    "meta": {
+      "name": "Meta & Self-Evolving",
+      "count": 6,
+      "skills": [
+        "self-evolving-skill", "skill-guard", "agent-autonomy-kit",
+        "auto-updater", "skill-scanner-guard", "openclaw-anything"
+      ]
+    },
+    "development": {
+      "name": "Development",
+      "count": 20,
+      "skills": [
+        "github", "git-essentials", "gitclassic", "docker", "k8s",
+        "react", "py", "vscode", "cursor-agent", "database",
+        "postgres", "aws-infra", "s3", "nodejs", "audit-fix",
+        "ffmpeg", "computer-use", "desktop-control", "coding-agent"
+      ]
+    }
+  },
+  "repository": "https://github.com/jiangopen8/awesome-openclaw-skills",
+  "author": "jiangopen8",
+  "license": "MIT"
+}
